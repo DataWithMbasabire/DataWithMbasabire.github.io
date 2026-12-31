@@ -75,7 +75,7 @@ and discussions about data analytics.
 
 🌐 **Portfolio:** [Visit My Website](https://datawithmbasabire.github.io/)
 
-💬 **Contact:** [Send Me a Message](https://datawithmbasabire.github.io/#contact)
+💬 **Contact:** [Send Me a Message](https://https://formspree.io/f/xljnvwkj)
 
 ---
 
