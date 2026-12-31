@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>DataWithMbasabire | Data Analytics Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #111827;
+      color: white;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 70px 20px;
+      text-align: center;
+      background: #1f2937;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #d1d5db;
+      font-size: 18px;
+    }
+
+    nav {
+      text-align: center;
+      padding: 20px;
+      background: #111827;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+
+    nav a:hover {
+      color: #60a5fa;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 50px 25px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .project {
+      background: #1f2937;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+
+    .project a {
+      color: #60a5fa;
+    }
+
+    label {
+      display: block;
+      font-size: 24px;
+      color: #d1d5db;
+      margin-bottom: 12px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 18px;
+      background: #1f2937;
+      border: 1px solid #4b5563;
+      border-radius: 7px;
+      color: white;
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    textarea {
+      height: 220px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      padding: 18px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 7px;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #1f2937;
+      color: #d1d5db;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 30px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>DataWithMbasabire</h1>
+    <p>Data Analytics Portfolio</p>
+    <p>SQL | Power BI | Excel | Python</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+
+    <p>
+      Welcome to my data analytics portfolio.
+      Here I showcase projects focused on
+      data analysis, visualization, reporting,
+      and turning data into meaningful insights.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+      <h3>SQL Data Warehouse</h3>
+      <p>
+        Data warehouse development,
+        ETL processes, and data modeling.
+      </p>
+      <a href="https://github.com/DataWithMbasabire/sql-data-warehouse-project">
+        View Project
+      </a>
+    </div>
+
+    <div class="project">
+      <h3>Power BI Regional Sales Dashboard</h3>
+      <p>
+        Interactive sales performance
+        and profitability analysis.
+      </p>
+      <a href="https://github.com/DataWithMbasabire/PowerBi-Regional-Sales-Analysis-Dashboard">
+        View Project
+      </a>
+    </div>
+
+    <div class="project">
+      <h3>Excel Sales Performance Dashboard</h3>
+      <p>
+        Sales performance analysis
+        using Microsoft Excel.
+      </p>
+      <a href="https://github.com/DataWithMbasabire/Excel-Sales-Performance-Dashboard">
+        View Project
+      </a>
+    </div>
+  </section>
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form
+      action="https://formspree.io/f/YOUR_FORM_ID"
+      method="POST">
+
+      <label for="name">Name</label>
+      <input
+        id="name"
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        required>
+
+      <label for="email">Email</label>
+      <input
+        id="email"
+        type="email"
+        name="email"
+        placeholder="your@email.com"
+        required>
+
+      <label for="message">Message</label>
+      <textarea
+        id="message"
+        name="message"
+        placeholder="Your message here..."
+        required></textarea>
+
+      <button type="submit">
+        Send Message
+      </button>
+
+    </form>
+
+  </section>
+
+  <footer>
+    <p>© DataWithMbasabire | Data Analytics Portfolio</p>
+  </footer>
+
+</body>
+</html>
