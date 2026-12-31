@@ -1,12 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<!-- =========================================================
+     PROJECT: DATA ANALYTICS PORTFOLIO
+     AUTHOR: Protogene Mbasabire
+
+     DESCRIPTION:
+     Personal portfolio website showcasing data analytics
+     projects, technical expertise, professional networking
+     profiles, and a contact form.
+
+     TECHNOLOGIES:
+     - HTML5: Website structure and content
+     - CSS3: Styling, layout, and responsiveness
+     - GitHub Pages: Website hosting
+     - Formspree: Contact form processing
+
+     FILE STRUCTURE:
+     - index.html  : Main website file
+     - profile.jpg : Profile picture
+
+     WEBSITE:
+     https://datawithmbasabire.github.io/
+
+     MAINTENANCE NOTES:
+     - Update personal information in the HEADER and ABOUT sections.
+     - Add or modify projects in the PROJECTS section.
+     - Update networking URLs in the CONNECT section.
+     - Configure the Formspree endpoint in the CONTACT section.
+     - Modify website appearance within the CSS STYLE section.
+
+     ========================================================= -->
+
 <head>
+
+  <!-- Character encoding for proper text display -->
   <meta charset="UTF-8">
+
+  <!-- Responsive viewport configuration for mobile devices -->
   <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
+  <!-- Website title displayed in browser tabs -->
   <title>Protogene Mbasabire | Data Analytics Portfolio</title>
+
+  <!-- =====================================================
+       INTERNAL CSS STYLING
+
+       All website styles are maintained within this file.
+
+       Main styling components:
+       1. General website appearance
+       2. Header and profile picture
+       3. Navigation
+       4. Content sections
+       5. Project cards
+       6. Social networking buttons
+       7. Contact form
+       8. Footer
+       9. Mobile responsiveness
+       ===================================================== -->
 
   <style>
 
@@ -14,14 +67,17 @@
      GENERAL WEBSITE STYLING
   ========================= */
 
+  /* Include padding and borders within element dimensions */
   * {
     box-sizing: border-box;
   }
 
+  /* Enable smooth scrolling between navigation sections */
   html {
     scroll-behavior: smooth;
   }
 
+  /* Define global background, typography, and text color */
   body {
     margin: 0;
     background: #111827;
@@ -30,29 +86,44 @@
     line-height: 1.6;
   }
 
+
   /* =========================
      HEADER SECTION
   ========================= */
 
+  /* Center introductory content and apply header background */
   header {
     padding: 70px 20px;
     text-align: center;
     background: #1f2937;
   }
 
+  /* Main portfolio heading */
   header h1 {
     font-size: 40px;
     margin-bottom: 10px;
   }
 
+  /* Professional subtitle and technical skills */
   header p {
     color: #d1d5db;
     font-size: 18px;
   }
 
+
   /* =========================
      PROFILE PICTURE
   ========================= */
+
+  /*
+     Display the profile image as a circle.
+
+     object-fit: cover prevents image distortion.
+     border-radius: 50% creates the circular appearance.
+
+     The image must be available as profile.jpg
+     in the same directory as index.html.
+  */
 
   .profile-picture {
     width: 180px;
@@ -64,29 +135,42 @@
     box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
   }
 
+
   /* =========================
      NAVIGATION MENU
   ========================= */
 
+  /* Center navigation links */
   nav {
     text-align: center;
     padding: 20px;
     background: #111827;
   }
 
+  /* Navigation link appearance */
   nav a {
     color: white;
     text-decoration: none;
     margin: 0 15px;
   }
 
+  /* Highlight navigation links when hovered */
   nav a:hover {
     color: #60a5fa;
   }
 
+
   /* =========================
      GENERAL SECTIONS
   ========================= */
+
+  /*
+     Apply consistent width and spacing to:
+     - About Me
+     - My Projects
+     - Let's Connect
+     - Contact Me
+  */
 
   section {
     max-width: 900px;
@@ -94,14 +178,24 @@
     padding: 50px 25px;
   }
 
+  /* Section headings */
   h2 {
     font-size: 32px;
     margin-bottom: 30px;
   }
 
+
   /* =========================
      PROJECT CARDS
   ========================= */
+
+  /*
+     Each project is displayed in a separate card.
+
+     To add another project:
+     Duplicate an existing <div class="project">
+     inside the PROJECTS section.
+  */
 
   .project {
     background: #1f2937;
@@ -110,13 +204,22 @@
     border-radius: 8px;
   }
 
+  /* Project repository links */
   .project a {
     color: #60a5fa;
   }
 
+
   /* =========================
      LET'S CONNECT SECTION
   ========================= */
+
+  /*
+     Flexbox arranges networking buttons horizontally.
+
+     flex-wrap allows buttons to move to another line
+     when there is insufficient horizontal space.
+  */
 
   .social-links {
     display: flex;
@@ -125,6 +228,7 @@
     flex-wrap: wrap;
   }
 
+  /* Shared styling for LinkedIn and ResearchGate buttons */
   .social-button {
     display: inline-block;
     padding: 15px 25px;
@@ -137,36 +241,54 @@
     transition: all 0.3s ease;
   }
 
+
   /* =========================
      LINKEDIN BUTTON
   ========================= */
 
+  /* LinkedIn button background */
   .linkedin {
     background-color: #0a66c2;
   }
 
+  /* Darken and slightly elevate button on hover */
   .linkedin:hover {
     background-color: #004182;
     transform: translateY(-3px);
   }
 
+
   /* =========================
      RESEARCHGATE BUTTON
   ========================= */
 
+  /* ResearchGate button background */
   .researchgate {
     background-color: #008c83;
   }
 
+  /* Darken and slightly elevate button on hover */
   .researchgate:hover {
     background-color: #006b64;
     transform: translateY(-3px);
   }
 
+
   /* =========================
      CONTACT FORM
   ========================= */
 
+  /*
+     Contact form fields:
+     - Name
+     - Email
+     - Message
+
+     Form submissions are handled by Formspree.
+     The endpoint is configured in the HTML form action.
+  */
+
+  /* Form field labels */
   label {
     display: block;
     font-size: 24px;
@@ -174,6 +296,7 @@
     margin-bottom: 12px;
   }
 
+  /* Shared input and textarea appearance */
   input,
   textarea {
     width: 100%;
@@ -186,11 +309,13 @@
     margin-bottom: 30px;
   }
 
+  /* Message field dimensions */
   textarea {
     height: 220px;
     resize: vertical;
   }
 
+  /* Submit button appearance */
   button {
     width: 100%;
     padding: 18px;
@@ -202,14 +327,17 @@
     cursor: pointer;
   }
 
+  /* Submit button hover effect */
   button:hover {
     background: #1d4ed8;
   }
+
 
   /* =========================
      FOOTER
   ========================= */
 
+  /* Footer background and text alignment */
   footer {
     text-align: center;
     padding: 25px;
@@ -217,51 +345,102 @@
     color: #d1d5db;
   }
 
+
   /* =========================
      MOBILE RESPONSIVENESS
   ========================= */
 
+  /*
+     Apply responsive adjustments to screens
+     with a maximum width of 600 pixels.
+
+     Changes include:
+     - Smaller header heading
+     - Smaller profile picture
+     - Adjusted navigation spacing
+     - Vertically stacked social buttons
+  */
+
   @media (max-width: 600px) {
 
+    /* Reduce heading size */
     header h1 {
       font-size: 30px;
     }
 
+    /* Reduce profile image dimensions */
     .profile-picture {
       width: 140px;
       height: 140px;
     }
 
+    /* Improve navigation spacing */
     nav a {
       display: inline-block;
       margin: 8px;
     }
 
+    /* Stack networking buttons vertically */
     .social-links {
       flex-direction: column;
     }
 
+    /* Make networking buttons full width */
     .social-button {
       width: 100%;
       text-align: center;
     }
   }
+
   </style>
-  
+
 </head>
+
 
 <body>
 
+  <!-- =====================================================
+       HEADER SECTION
+
+       Displays:
+       - Profile picture
+       - Portfolio owner's name
+       - Professional portfolio title
+       - Technical skills
+
+       To change the profile picture:
+       Replace profile.jpg with another image using
+       the same filename.
+       ===================================================== -->
+
   <header>
+
+    <!-- Professional profile picture -->
     <img
     src="profile.jpg"
     alt="Profile picture of Protogene Mbasabire"
     class="profile-picture">
-    
+
+    <!-- Portfolio owner's name -->
     <h1>Protogene Mbasabire</h1>
+
+    <!-- Portfolio description -->
     <p>Data Analytics Portfolio</p>
+
+    <!-- Main technical areas -->
     <p>R | Excel | SQL | Power BI | AI & Machine Learning</p>
+
   </header>
+
+
+  <!-- =====================================================
+       NAVIGATION MENU
+
+       Each link points to a section ID on this page.
+
+       Example:
+       href="#projects" navigates to id="projects".
+       ===================================================== -->
 
   <nav>
     <a href="#about">About</a>
@@ -270,126 +449,257 @@
     <a href="#contact">Contact</a>
   </nav>
 
+
+  <!-- =====================================================
+       ABOUT ME SECTION
+
+       Introduces the portfolio owner and summarizes
+       technical competencies and analytical interests.
+
+       Update the paragraphs below when professional
+       experience or technical skills change.
+       ===================================================== -->
+
   <section id="about">
+
     <h2>About Me</h2>
 
+    <!-- Portfolio introduction -->
     <p>
       Welcome to my Data Analytics Portfolio.
     </p>
 
+    <!-- Technical expertise and analytical approach -->
     <p>
     I am passionate about transforming raw data into
     meaningful insights that support informed
     decision-making and drive business growth.
     Through hands-on projects, I demonstrate my
-    skills in data cleaning, manipulation, integration, 
-    modeling, validation, analysis, visualization,and 
+    skills in data cleaning, manipulation, integration,
+    modeling, validation, analysis, visualization,and
     reporting using tools such as Excel, SQL, Power BI,and R.
-  </p>
+    </p>
 
-   <p>
+    <!-- Professional objectives -->
+    <p>
     My work focuses on uncovering trends,
     solving real-world business problems,
     and communicating complex data through
     clear, actionable insights.
-  </p>
+    </p>
+
   </section>
 
+
+  <!-- =====================================================
+       PROJECTS SECTION
+
+       Displays selected projects from GitHub.
+
+       Each project card includes:
+       1. Project title
+       2. Short description
+       3. Link to the GitHub repository
+
+       To add a new project:
+       Copy an existing project card and update its
+       title, description, and repository URL.
+
+       To reorder projects:
+       Move the corresponding project card.
+       ===================================================== -->
+
   <section id="projects">
+
     <h2>My Projects</h2>
 
-     <div class="project">
+
+    <!-- PROJECT 1: POWER BI REGIONAL SALES DASHBOARD -->
+
+    <div class="project">
+
       <h3>Power BI Regional Sales Dashboard</h3>
+
       <p>
-        Interactive sales performance 
+        Interactive sales performance
         and profitability analysis.
       </p>
+
       <a href="https://github.com/DataWithMbasabire/PowerBi-Regional-Sales-Analysis-Dashboard">
         View Project
       </a>
+
     </div>
 
+
+    <!-- PROJECT 2: SQL DATA WAREHOUSE -->
+
     <div class="project">
+
       <h3>SQL Data Warehouse Project</h3>
+
       <p>
-        Data warehouse development, ETL processes, 
+        Data warehouse development, ETL processes,
         data integration, data modeling, and reporting.
       </p>
+
       <a href="https://github.com/DataWithMbasabire/sql-data-warehouse-project">
         View Project
       </a>
+
     </div>
 
+
+    <!-- PROJECT 3: EXCEL SALES DASHBOARD -->
+
     <div class="project">
+
       <h3>Excel Sales Performance Dashboard</h3>
+
       <p>
-        Sales performance analysis 
+        Sales performance analysis
         using Microsoft Excel.
       </p>
+
       <a href="https://github.com/DataWithMbasabire/Excel-Sales-Performance-Dashboard">
         View Project
       </a>
+
     </div>
 
-      <div class="project">
+
+    <!-- PROJECT 4: R AIRLINE ARRIVAL DELAY ANALYSIS -->
+
+    <div class="project">
+
       <h3>US Airlines Arrival Delay Analysis</h3>
+
       <p>
         Data Analysis, Data Manipulation, Data Visualization, Interpretation.
       </p>
+
       <a href="https://github.com/DataWithMbasabire/R-US-Airlines-Arrival-Delay-Analysis">
         View Project
       </a>
+
     </div>
+
   </section>
+
+
+  <!-- =====================================================
+       LET'S CONNECT SECTION
+
+       Provides links to professional networking
+       and academic research profiles.
+
+       LinkedIn:
+       Professional networking and career connections.
+
+       ResearchGate:
+       Academic research and collaboration.
+
+       target="_blank":
+       Opens the destination in a new browser tab.
+
+       rel="noopener noreferrer":
+       Adds security and privacy protections
+       for links opened in a new tab.
+
+       To update:
+       Replace the URL in the corresponding href.
+       ===================================================== -->
 
   <section id="connect">
 
-  <h2>Let's Connect</h2>
+    <h2>Let's Connect</h2>
 
-  <p>
-    I'm always open to professional networking,
-    research collaborations, and opportunities
-    to exchange ideas.
+    <!-- Networking introduction -->
+    <p>
+      I'm always open to professional networking,
+      research collaborations, and opportunities
+      to exchange ideas.
 
-    Feel free to connect with me through
-    the platforms below:
-  </p>
+      Feel free to connect with me through
+      the platforms below:
+    </p>
 
-  <div class="social-links">
+    <!-- Professional networking buttons -->
+    <div class="social-links">
 
-    <a
-      href="https://www.linkedin.com/in/protogene-mbasabire-46184a120/"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="social-button linkedin">
 
-      Connect on LinkedIn
+      <!-- LINKEDIN PROFILE -->
 
-    </a>
+      <a
+        href="https://www.linkedin.com/in/protogene-mbasabire-46184a120/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-button linkedin">
 
-    <a
-      href="https://www.researchgate.net/profile/Protogene-Mbasabire"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="social-button researchgate">
+        Connect on LinkedIn
 
-      View My ResearchGate
+      </a>
 
-    </a>
 
-  </div>
+      <!-- RESEARCHGATE PROFILE -->
 
-</section>
+      <a
+        href="https://www.researchgate.net/profile/Protogene-Mbasabire"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-button researchgate">
+
+        View My ResearchGate
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       CONTACT ME SECTION
+
+       Allows visitors to send messages through Formspree.
+
+       FORM FIELDS:
+       - name: Visitor's name
+       - email: Visitor's email address
+       - message: Visitor's message
+
+       FORM CONFIGURATION:
+       action:
+       Specifies the Formspree submission endpoint.
+
+       method="POST":
+       Sends the submitted form data to Formspree.
+
+       required:
+       Prevents submission when mandatory fields
+       are empty.
+
+       To change the receiving email:
+       Update the corresponding settings in Formspree.
+
+       To change the form endpoint:
+       Update the URL in the action attribute.
+       ===================================================== -->
 
   <section id="contact">
 
     <h2>Contact Me</h2>
 
+    <!-- Contact form -->
     <form
       action="https://formspree.io/f/xljnvwkj"
       method="POST">
 
+
+      <!-- VISITOR NAME -->
+
       <label for="name">Name</label>
+
       <input
         id="name"
         type="text"
@@ -397,7 +707,11 @@
         placeholder="Your Name"
         required>
 
+
+      <!-- VISITOR EMAIL -->
+
       <label for="email">Email</label>
+
       <input
         id="email"
         type="email"
@@ -405,12 +719,19 @@
         placeholder="your@email.com"
         required>
 
+
+      <!-- VISITOR MESSAGE -->
+
       <label for="message">Message</label>
+
       <textarea
         id="message"
         name="message"
         placeholder="Your message here..."
         required></textarea>
+
+
+      <!-- FORM SUBMISSION BUTTON -->
 
       <button type="submit">
         Send Message
@@ -419,6 +740,15 @@
     </form>
 
   </section>
+
+
+  <!-- =====================================================
+       FOOTER SECTION
+
+       Displays portfolio ownership information.
+
+       Update this text if the portfolio name changes.
+       ===================================================== -->
 
   <footer>
     <p>© Protogene Mbasabire | Data Analytics Portfolio</p>
