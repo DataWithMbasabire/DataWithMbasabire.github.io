@@ -14,20 +14,6 @@ Discover my projects, technical skills, and professional interests through my pe
 
 ---
 
-## 🛠️ Technical Skills
-
-| Category | Tools & Technologies |
-|----------|----------------------|
-| Data Analysis | Microsoft Excel, SQL, R |
-| Business Intelligence | Microsoft Power BI, Microsoft Excel |
-| Data Visualization | Power BI, Excel, ggplot2 |
-| Database Management | SQL Server, T-SQL |
-| Data Preparation | Data Cleaning, Transformation, ETL |
-| Statistical Analysis | R, Exploratory Data Analysis |
-| Emerging Interests | Artificial Intelligence, Machine Learning |
-
----
-
 ## 🚀 Featured Projects
 
 ### 📊 1. Power BI Regional Sales Analysis Dashboard
@@ -60,6 +46,20 @@ An interactive Excel dashboard developed to monitor business performance and com
 An exploratory data analysis project investigating airline arrival delays using R.
 
 🔗 [Explore R Analysis Project](https://github.com/DataWithMbasabire/R-US-Airline-Arrival-Delay-Analysis)
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Tools & Technologies |
+|----------|----------------------|
+| Data Analysis | Microsoft Excel, SQL, R |
+| Business Intelligence | Microsoft Power BI, Microsoft Excel |
+| Data Visualization | Power BI, Excel, ggplot2 |
+| Database Management | SQL Server, T-SQL |
+| Data Preparation | Data Cleaning, Transformation, ETL |
+| Statistical Analysis | R, Exploratory Data Analysis |
+| Emerging Interests | Artificial Intelligence, Machine Learning |
 
 ---
 
