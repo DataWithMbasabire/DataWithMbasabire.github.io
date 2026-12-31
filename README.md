@@ -10,7 +10,7 @@ I am passionate about transforming complex datasets into meaningful insights tha
 
 Discover my projects, technical skills, and professional interests through my personal portfolio website.
 
-### 🚀 [Visit My Portfolio Website](https://datawithmbasabire.github.io/)
+### 🔗 [Visit My Portfolio Website](https://datawithmbasabire.github.io/)
 
 ---
 
