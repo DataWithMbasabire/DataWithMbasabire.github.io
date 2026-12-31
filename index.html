@@ -9,132 +9,245 @@
   <title>Protogene Mbasabire | Data Analytics Portfolio</title>
 
   <style>
-    * {
-      box-sizing: border-box;
-    }
 
-    html {
-      scroll-behavior: smooth;
-    }
+  /* =========================
+     GENERAL WEBSITE STYLING
+  ========================= */
 
-    body {
-      margin: 0;
-      background: #111827;
-      color: white;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-    }
+  * {
+    box-sizing: border-box;
+  }
 
-    header {
-      padding: 70px 20px;
-      text-align: center;
-      background: #1f2937;
-    }
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+
+  /* =========================
+     HEADER SECTION
+  ========================= */
+
+  header {
+    padding: 70px 20px;
+    text-align: center;
+    background: #1f2937;
+  }
+
+  header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  header p {
+    color: #d1d5db;
+    font-size: 18px;
+  }
+
+  /* =========================
+     PROFILE PICTURE
+  ========================= */
+
+  .profile-picture {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2563eb;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+  }
+
+  /* =========================
+     NAVIGATION MENU
+  ========================= */
+
+  nav {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+  }
+
+  nav a:hover {
+    color: #60a5fa;
+  }
+
+  /* =========================
+     GENERAL SECTIONS
+  ========================= */
+
+  section {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 25px;
+  }
+
+  h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+
+  /* =========================
+     PROJECT CARDS
+  ========================= */
+
+  .project {
+    background: #1f2937;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+  }
+
+  .project a {
+    color: #60a5fa;
+  }
+
+  /* =========================
+     LET'S CONNECT SECTION
+  ========================= */
+
+  .social-links {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+  }
+
+  .social-button {
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+
+  /* =========================
+     LINKEDIN BUTTON
+  ========================= */
+
+  .linkedin {
+    background-color: #0a66c2;
+  }
+
+  .linkedin:hover {
+    background-color: #004182;
+    transform: translateY(-3px);
+  }
+
+  /* =========================
+     RESEARCHGATE BUTTON
+  ========================= */
+
+  .researchgate {
+    background-color: #008c83;
+  }
+
+  .researchgate:hover {
+    background-color: #006b64;
+    transform: translateY(-3px);
+  }
+
+  /* =========================
+     CONTACT FORM
+  ========================= */
+
+  label {
+    display: block;
+    font-size: 24px;
+    color: #d1d5db;
+    margin-bottom: 12px;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 18px;
+    background: #1f2937;
+    border: 1px solid #4b5563;
+    border-radius: 7px;
+    color: white;
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+
+  textarea {
+    height: 220px;
+    resize: vertical;
+  }
+
+  button {
+    width: 100%;
+    padding: 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 22px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #1d4ed8;
+  }
+
+  /* =========================
+     FOOTER
+  ========================= */
+
+  footer {
+    text-align: center;
+    padding: 25px;
+    background: #1f2937;
+    color: #d1d5db;
+  }
+
+  /* =========================
+     MOBILE RESPONSIVENESS
+  ========================= */
+
+  @media (max-width: 600px) {
 
     header h1 {
-      font-size: 40px;
-      margin-bottom: 10px;
+      font-size: 30px;
     }
 
-    header p {
-      color: #d1d5db;
-      font-size: 18px;
-    }
-
-    nav {
-      text-align: center;
-      padding: 20px;
-      background: #111827;
+    .profile-picture {
+      width: 140px;
+      height: 140px;
     }
 
     nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 15px;
+      display: inline-block;
+      margin: 8px;
     }
 
-    nav a:hover {
-      color: #60a5fa;
+    .social-links {
+      flex-direction: column;
     }
 
-    section {
-      max-width: 900px;
-      margin: auto;
-      padding: 50px 25px;
-    }
-
-    h2 {
-      font-size: 32px;
-      margin-bottom: 30px;
-    }
-
-    .project {
-      background: #1f2937;
-      padding: 25px;
-      margin-bottom: 20px;
-      border-radius: 8px;
-    }
-
-    .project a {
-      color: #60a5fa;
-    }
-
-    label {
-      display: block;
-      font-size: 24px;
-      color: #d1d5db;
-      margin-bottom: 12px;
-    }
-
-    input, textarea {
+    .social-button {
       width: 100%;
-      padding: 18px;
-      background: #1f2937;
-      border: 1px solid #4b5563;
-      border-radius: 7px;
-      color: white;
-      font-size: 20px;
-      margin-bottom: 30px;
-    }
-
-    textarea {
-      height: 220px;
-      resize: vertical;
-    }
-
-    button {
-      width: 100%;
-      padding: 18px;
-      background: #2563eb;
-      color: white;
-      border: none;
-      border-radius: 7px;
-      font-size: 22px;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background: #1d4ed8;
-    }
-
-    footer {
       text-align: center;
-      padding: 25px;
-      background: #1f2937;
-      color: #d1d5db;
     }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 30px;
-      }
-
-      nav a {
-        display: inline-block;
-        margin: 8px;
-      }
-    }
+  }
   </style>
+  
 </head>
 
 <body>
