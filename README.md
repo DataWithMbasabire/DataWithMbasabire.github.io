@@ -1,4 +1,4 @@
-## 📊 Data Analytics | Business Intelligence | Data Visualization | Research
+## 📊  Research | Data Analytics | Business Intelligence | Data Visualization
 
 Welcome to my Data Analytics Portfolio! 
 
