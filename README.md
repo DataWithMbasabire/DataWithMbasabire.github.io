@@ -1,6 +1,6 @@
 ## 📊 Data Analytics | Business Intelligence | Data Visualization | Research
 
-Welcome to my Data Analytics Portfolio!
+Welcome to my Data Analytics Portfolio! 
 
 I am passionate about transforming complex datasets into meaningful insights that support evidence-based decision-making, improve business performance, and address real-world challenges.
 
